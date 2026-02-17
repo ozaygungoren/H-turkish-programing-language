@@ -1,0 +1,80 @@
+📘 H Dil Editörü — Nasıl Kullanılır
+▶ Programı başlatma
+
+Python dosyasını çalıştır:
+
+python h_gui.py
+
+
+Açılan pencerede 3 bölüm görürsün:
+
+1️⃣ H Kodun → H dili kodunu buraya yazarsın
+2️⃣ Kullanıcı Girdisi → oku komutu için veri girersin
+3️⃣ Çıktı → program sonucu burada görünür
+
+✍ Kod yazma
+🖨 Yazı yazdırma
+yazdır "Merhaba Dünya"
+
+🔢 Sayı değişken
+sayı yas = 15
+yazdır yas
+
+📝 Metin değişken
+metin isim = "Ozay"
+yazdır isim
+
+⌨ Kullanıcıdan veri alma (oku)
+
+Input kutusuna değer yaz
+
+Kodda oku kullan
+
+Örnek
+
+Kod:
+
+metin isim = oku
+yazdır isim
+
+
+Input kutusuna:
+
+Ahmet
+
+
+Çıktı:
+
+Ahmet
+
+💬 Yorum satırı
+
+Programın okumadığı not yazmak için:
+
+# bu bir yorum
+
+▶ Programı çalıştırma
+
+Kod yazdıktan sonra:
+
+👉 ÇALIŞTIR butonuna bas
+
+Sonuç altta görünür.
+
+⚠ Kurallar
+
+✔ Metinler " " içinde yazılır
+✔ Sayı değişkenine sadece sayı girilir
+✔ oku kullanıyorsan input kutusuna değer yaz
+
+🧪 Örnek tam program
+yazdır "Adın ne?"
+metin isim = oku
+yazdır "Merhaba"
+yazdır isim
+
+## ⚠ Bilinen Hatalar (v0.1.0)
+
+- Birden fazla "oku" komutu aynı giriş değerini kullanabilir.
+- Sayı değişkeni için boş giriş hata verebilir.
+- Geliştirme devam ediyor.
